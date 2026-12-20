@@ -4,13 +4,15 @@ Device tree for the **Xiaomi Redmi Note 14 Pro+ 5G (amethyst)**.
 
 ## Repositories
 
-| Repository      | Link                                                              |
-| --------------- | ----------------------------------------------------------------- |
-| Device Tree     | https://github.com/BluedMC-Amethyst/device_xiaomi_amethyst        |
-| Kernel Tree     | https://github.com/BluedMC-Amethyst/device_xiaomi_amethyst-kernel |
-| Vendor Tree     | https://github.com/BluedMC-Amethyst/vendor_xiaomi_amethyst        |
-| Vendor SEPolicy | https://github.com/BluedMC-Amethyst/device_qcom_sepolicy_vndr     |
-| Local Manifest  | https://github.com/BluedMC-Amethyst/local_manifest-amethyst       |
+| Repository         | Link                                                                         |
+| ------------------ | ---------------------------------------------------------------------------- |
+| Device Tree        | https://github.com/BluedMC-Amethyst/device_xiaomi_amethyst                   |
+| Vendor Tree        | https://github.com/BluedMC-Amethyst/vendor_xiaomi_amethyst                   |
+| Vendor SEPolicy    | https://github.com/BluedMC-Amethyst/device_qcom_sepolicy_vndr                |
+| Local Manifest     | https://github.com/BluedMC-Amethyst/local_manifest-amethyst                  |
+| Kernel Devicetrees | https://github.com/BluedMC-Amethyst/android_kernel_xiaomi_sm7635-devicetrees |
+| Kernel Modules     | https://github.com/BluedMC-Amethyst/android_kernel_xiaomi_sm7635-modules     |
+| Kernel Source      | https://github.com/BluedMC-Amethyst/android_kernel_xiaomi_sm7635             |
 
 ---
 
